@@ -1,0 +1,6 @@
+.review {
+  margin-top: 12px;
+  padding: 0 16px;
+  border-left: 3px solid #cdb47a;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,17 @@
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.text {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.view {
+  padding: 0 16px 16px;
+  border: 1px solid #cdb47a;
+  overflow-wrap: anywhere;
+}
